@@ -1,0 +1,16 @@
+node_modules
+vendor
+.git
+.github
+.env
+.phpunit.result.cache
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+tests
+public/hot
+.phpunit.cache
+database/*.sqlite
+Dockerfile
+.dockerignore

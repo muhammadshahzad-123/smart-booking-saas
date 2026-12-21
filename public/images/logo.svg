@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-label="SmartBooking">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <style>
+      .word { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 54px; letter-spacing: -1.5px; }
+      .a { fill: #0f172a; }
+      .b { fill: #4f46e5; }
+      @media (prefers-color-scheme: dark) { .a { fill: #f8fafc; } .b { fill: #818cf8; } }
+    </style>
+  </defs>
+  <rect x="12" y="12" width="96" height="96" rx="26" fill="url(#g)"/>
+  <g transform="translate(26 26) scale(0.68)" fill="none">
+    <rect x="14" y="22" width="72" height="66" rx="20" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="7"/>
+    <path d="M34 12V30M66 12V30" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M33 57L45 69L67 45" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="130" y="78" class="word"><tspan class="a">Smart</tspan><tspan class="b">Booking</tspan></text>
+</svg>

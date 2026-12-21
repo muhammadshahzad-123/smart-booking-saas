@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: smart-booking-saas
+    runtime: docker
+    plan: free
+    region: oregon
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: APP_NAME
+        value: SmartBooking
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: APP_URL
+        value: https://smart-booking-saas.onrender.com
+      - key: ASSET_URL
+        value: https://smart-booking-saas.onrender.com
+      - key: DB_CONNECTION
+        value: sqlite
+      - key: DB_DATABASE
+        value: /var/www/html/database/database.sqlite
+      - key: SESSION_DRIVER
+        value: database
+      - key: CACHE_STORE
+        value: database
+      - key: QUEUE_CONNECTION
+        value: sync
+      # Generate one with: php artisan key:generate --show  (paste the base64:... value in the Render dashboard)
+      - key: APP_KEY
+        sync: false
+      # Set to your business timezone, e.g. Asia/Karachi. Controls "today" and which slots count as past.
+      - key: APP_TIMEZONE
+        value: UTC
+      # Demo deployment: seeds demo accounts. Set to "false" (and change passwords) for real use.
+      - key: SEED_DEMO_DATA
+        value: "true"
+      - key: DEMO_PASSWORD
+        sync: false
