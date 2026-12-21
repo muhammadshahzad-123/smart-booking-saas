@@ -6,6 +6,7 @@
 
 Salons, clinics, studios and consultants each get a branded booking page, staff scheduling and a live availability calendar, all on one platform with strict per-business data isolation.
 
+![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)
 ![Inertia](https://img.shields.io/badge/Inertia.js-2-9553E9)
