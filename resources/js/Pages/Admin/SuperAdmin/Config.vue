@@ -20,6 +20,7 @@ const runtimeRows = [
     { key: 'app_url', label: 'App URL' },
     { key: 'app_timezone', label: 'Timezone' },
     { key: 'php_version', label: 'PHP Version' },
+    { key: 'laravel_version', label: 'Laravel Framework' },
 ];
 
 const serviceRows = [

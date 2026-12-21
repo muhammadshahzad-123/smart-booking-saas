@@ -6,7 +6,7 @@
     "authors": [
         { "name": "Muhammad Shahzad", "homepage": "https://github.com/muhammadshahzad-123" }
     ],
-    "keywords": ["booking", "saas", "multi-tenant", "appointments"],
+    "keywords": ["laravel", "framework"],
     "require": {
         "php": "^8.4",
         "inertiajs/inertia-laravel": "^2.0",
