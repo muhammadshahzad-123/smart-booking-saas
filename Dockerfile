@@ -1,5 +1,5 @@
 # ==============================================================================
-# Multi-Stage Production Dockerfile for Laravel 13 + Inertia.js + Vite
+# Multi-Stage Production Dockerfile for Inertia.js + Vite
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -44,7 +44,7 @@ RUN apk add --no-cache \
     nginx \
     supervisor
 
-# Install required PHP extensions for Laravel 13 & SQLite
+# Install required PHP extensions for SQLite
 RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
     && docker-php-ext-install -j$(nproc) \
         pdo \
@@ -81,7 +81,7 @@ RUN rm -f public/hot
 # 4. Copy pre-built frontend assets from Node stage
 COPY --from=node_builder /app/public/build ./public/build
 
-# 5. Generate optimized autoloader and run Laravel package discovery
+# 5. Generate optimized autoloader and run package discovery
 RUN composer dump-autoload --optimize --no-dev --classmap-authoritative --ignore-platform-reqs \
     && php artisan package:discover --ansi
 
