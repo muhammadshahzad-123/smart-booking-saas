@@ -10,6 +10,8 @@ Salons, clinics, studios and consultants each get a branded booking page, staff 
 ![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)
 ![Inertia](https://img.shields.io/badge/Inertia.js-2-9553E9)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-3-38B2AC?logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-40%20passing-brightgreen)
 
 </div>
 
